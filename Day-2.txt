@@ -1,0 +1,104 @@
+1.Conditional Operators (Ternary)
+
+Program:
+
+class conditional {
+ public static void main(String args[]) {
+ int a = 45, b = 35, c;
+ c = a > b ? a : b;
+ System.out.println("The Greatest Number is :" + c);
+ }
+}
+Output:
+The Greatest Number is :45
+
+2.Unary Operators
+
+Program:
+
+class add {
+ public static void main(String args[]) {
+ int a = 10;
+ System.out.println(a); // 10
+ System.out.println(a++); // 10 (Post increment)
+ System.out.println(a); // 11
+ System.out.println(++a); // 12 (Pre increment)
+ }
+}
+Output:
+10
+10
+11
+12
+
+3.Bitwise & Shift Operators
+
+Program:
+
+class Bitwise {
+ public static void main(String[] args) {
+ int a = 10, b = 2;
+ System.out.println("Bitwise AND & :" + (a & b));
+ System.out.println("Bitwise OR | :" + (a | b));
+ System.out.println("Bitwise XOR ^ :" + (a ^ b));
+ System.out.println("Complement ~ :" + (~a));
+ System.out.println("Right shift >> :" + (a >> b));
+ System.out.println("Left shift << :" + (a << b));
+ }
+}
+Output:
+Bitwise AND & :2
+Bitwise OR | :10
+Bitwise XOR ^ :8
+Complement ~ :-11
+Right shift >> :2
+Left shift << :40
+
+4. User Input in Java
+
+Program:
+
+import java.util.Scanner;
+public class UserInputExample {
+ public static void main(String[] args) {
+ Scanner in = new Scanner(System.in);
+ String Name;
+ int Age;
+ 
+ System.out.print("Enter your name :");
+ Name = in.nextLine();
+ 
+ System.out.print("Enter your age :");
+ Age = in.nextInt();
+ 
+ System.out.println("Hello, " + Name + "! You are " + Age + " years 
+old.");
+ }
+}
+Output:
+Enter your name :John
+Enter your age :25
+Hello, John! You are 25 years old.
+
+5.Algebraic Calculation
+
+program:
+
+import java.util.Scanner;
+class getting_inputs {
+ public static void main(String[] args) {
+ Scanner in = new Scanner(System.in);
+ int a, b, c;
+ System.out.println("Enter the Two values :");
+ a = in.nextInt();
+ b = in.nextInt();
+ 
+ c = (a*a) + (b*b) + (2*a*b); // (a+b)²
+ System.out.println("Result :" + c);
+ }
+}
+Output:
+Enter the Two values :
+3
+4
+Result :49

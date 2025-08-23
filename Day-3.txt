@@ -1,0 +1,191 @@
+1.If Statements
+
+Program:
+
+import java.util.Scanner;
+class if_statement {
+ public static void main(String[] args) {
+ int age;
+ System.out.println("Enter your age :");
+ Scanner in = new Scanner(System.in);
+ age = in.nextInt();
+ if(age >= 18) {
+ System.out.println("You are eligible for Vote");
+ }
+ }
+}
+Output:
+Enter your age :
+20
+You are eligible for Vote
+
+2.Nested If Statements
+
+Program:
+
+public class NestedIf {
+ public static void main(String[] args) {
+ int x = 30;
+ int y = 10;
+ if (x > y) {
+ System.out.println("x is greater than y");
+ if (x > 20) {
+ System.out.println("x is also greater than 20");
+ } else {
+ System.out.println("x is not greater than 20");
+ }
+ } else if (x < y) {
+ System.out.println("x is less than y");
+ } else {
+ System.out.println("x is equal to y");
+ }
+ }
+}
+Output:
+x is greater than y
+x is also greater than 20
+
+3.Switch Statements
+
+Program:
+
+import java.util.Scanner;
+class Calculator {
+ public static void main(String[] args) {
+ int ch, n1, n2;
+ System.out.println("1.Addition");
+ System.out.println("2.Subtraction");
+ System.out.println("3.Multiplication");
+ System.out.println("4.Division");
+ System.out.println("Enter your choice : ");
+ Scanner in = new Scanner(System.in);
+ ch = in.nextInt();
+ System.out.println("Enter two operands: ");
+ n1 = in.nextInt();
+ n2 = in.nextInt();
+ switch (ch) {
+ case 1:
+ System.out.println("sum = " + (n1 + n2));
+ break;
+ case 2:
+ System.out.println("sub = " + (n1 - n2));
+ break;
+ case 3:
+ System.out.println("mul = " + (n1 * n2));
+ break;
+ case 4:
+ System.out.println("division = " + (n1 / n2));
+ break;
+ default:
+ System.out.println("Error! Select only from 1 to 4");
+ }
+ }
+}
+Output:
+1.Addition
+2.Subtraction
+3.Multiplication
+4.Division
+Enter your choice : 
+1
+Enter two operands: 
+15
+25
+sum = 40
+
+Loops in Java
+
+4.While Loop:
+
+import java.util.Scanner;
+class while_loop {
+ public static void main(String[] args) {
+ System.out.println("Enter the Limit :");
+ Scanner in = new Scanner(System.in);
+ int n = in.nextInt();
+ int i = 1;
+ while(i <= n) {
+ System.out.println(i);
+ i++;
+ }
+ }
+}
+Output (n=5):
+Enter the Limit :
+5
+1
+2
+3
+4
+5
+
+5.Do-While Loop:
+
+import java.util.Scanner;
+class do_while {
+ public static void main(String[] args) {
+ System.out.println("Enter the Limit :");
+ Scanner in = new Scanner(System.in);
+ int n = in.nextInt();
+ int i = 1;
+ do {
+ System.out.println(i);
+ i++;
+ } while(i <= n);
+ }
+}
+
+6.For Loop:
+
+import java.util.Scanner;
+class for_loop {
+ public static void main(String[] args) {
+ System.out.println("Enter the Limit :");
+ Scanner in = new Scanner(System.in);
+ int n = in.nextInt();
+ for(int i = 1; i <= n; i++) {
+ System.out.println(i);
+ }
+ }
+}
+
+7.Enhanced For Loop (For-Each)
+
+Program:
+
+class Enhanced_for {
+ public static void main(String[] args) {
+ int number[] = {10, 20, 30, 40, 50};
+ for(int n : number) {
+ System.out.println(n);
+ }
+ }
+}
+Output:
+10
+20
+30
+40
+50
+
+8.Nested Loops
+
+Program:
+
+class Nested_forloop {
+ public static void main(String[] args) {
+ int i, j;
+ for(i = 1; i <= 5; i++) {
+ for(j = 1; j <= i; j++) {
+ System.out.print("*");
+ }
+ System.out.println("");
+ }
+ }
+}
+Output:
+*
+**
+***
+****
+*****

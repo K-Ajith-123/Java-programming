@@ -1,0 +1,146 @@
+1. Variables in Java
+
+Program:
+
+public class Variables {
+ public static void main(String[] args) {
+ String name = "Ajith";
+ int age = 20;
+ float percent = 89.9f;
+ char gender = 'M';
+ boolean married = false;
+ 
+ System.out.println("Name :" + name);
+ System.out.println("Age : " + age);
+ System.out.println("percent : " + percent);
+ System.out.println("Gender : " + gender);
+ System.out.println("Married : " + married);
+ }
+}
+Output:
+Name :Ajith
+Age : 20
+percent : 89.9
+Gender : M
+Married : false
+
+2.Integer to Double (Widening)
+
+Program:
+
+class casting {
+ public static void main(String[] args) {
+ int a = 10;
+ double b = a;
+ System.out.println("Int :" + a);
+ System.out.println("Double :" + b);
+ }
+}
+Output:
+Int :10
+Double :10.0
+
+3.Double to Integer (Narrowing)
+
+Program:
+
+class casting {
+ public static void main(String[] args) {
+ double d = 25.5385;
+ int c = (int)d;
+ System.out.println("Double :" + d);
+ System.out.println("Int :" + c);
+ }
+}
+Output:
+Double :25.5385
+Int :25
+
+4. Arithmetic Operators
+
+Program: 
+
+class add {
+ public static void main(String[] args) {
+ int a = 123, b = 10;
+ System.out.println("Addition : " + (a + b));
+ System.out.println("Subtraction : " + (a - b));
+ System.out.println("Multiplication : " + (a * b));
+ System.out.println("Division : " + (a / b));
+ System.out.println("Modulo : " + (a % b));
+ }
+}
+Output:
+Addition : 133
+Subtraction : 113
+Multiplication : 1230
+Division : 12
+Modulo : 3
+
+5. Assignment Operators
+
+Program:
+
+class Assignment {
+ public static void main(String[] args) {
+ int a = 123;
+ System.out.println(a); // 123
+ a += 10;
+ System.out.println(a); // 133
+ a -= 10;
+ System.out.println(a); // 123
+ a *= 10;
+ System.out.println(a); // 1230
+ a /= 10;
+ System.out.println(a); // 123
+ a %= 10;
+ System.out.println(a); // 3
+ }
+}
+Output:
+123
+133
+123
+1230
+123
+3
+
+6. Relational Operators
+
+Program:
+
+class relational {
+ public static void main(String[] args) {
+ int a = 110, b = 109;
+ System.out.println("Equal to :" + (a == b));
+ System.out.println("Not equal :" + (a != b));
+ System.out.println("Greater than :" + (a > b));
+ System.out.println("Less than :" + (a < b));
+ System.out.println("Greater than or equal :" + (a >= b));
+ System.out.println("Less than or equal :" + (a <= b));
+ }
+}
+Output:
+Equal to :false
+Not equal :true
+Greater than :true
+Less than :false
+Greater than or equal :true
+Less than or equal :false
+
+7. Logical Operators
+
+Program:
+
+class Logical {
+ public static void main(String[] args) {
+ int m1 = 25, m2 = 75;
+ System.out.println("AND && :" + (m1 >= 35 && m2 >= 35));
+ System.out.println("OR || :" + (m1 >= 35 || m2 >= 35));
+ System.out.println("NOT ! :" + (!(m1 > m2)));
+ }
+}
+Output:
+AND && :false
+OR || :true
+NOT ! :true
